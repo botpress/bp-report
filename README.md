@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. It belongs to an earlier version of Botpress. Botpress is now the AI agent platform for customer support: see [botpress.com](https://botpress.com) and the current code at [botpress/botpress](https://github.com/botpress/botpress).
+
 # Botpress Issue Reporter
 
 This is a custom module that allows you to quickly and easily share issues with your conversations in botpress with your team or with the botpress team. 
